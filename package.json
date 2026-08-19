@@ -1,0 +1,27 @@
+{
+  "name": "private_clipboard",
+  "version": "1.0.0",
+  "description": "私人全能剪贴板（Private Clipboard）- 自托管剪贴板：文字/图片/文件一键保存，支持收藏目录与限时直通分享链接。Self-hosted clipboard.",
+  "author": "上海翔远工作室（Shanghai Xiangyuan Studio）MilesYang",
+  "license": "MIT",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "clipboard",
+    "self-hosted",
+    "paste",
+    "share",
+    "剪贴板",
+    "自托管"
+  ],
+  "dependencies": {
+    "better-sqlite3": "^9.4.5",
+    "express": "^4.21.1"
+  }
+}

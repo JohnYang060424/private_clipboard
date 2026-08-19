@@ -1,0 +1,11 @@
+{
+  "_comment": "私人全能剪贴板配置示例。复制本文件为 config.json 并填写真实值；config.json 已被 .gitignore 排除，不会提交到仓库。",
+  "username": "admin",
+  "password": "请改为至少 12 位的强密码",
+  "auth_secret_comment": "登录 Cookie 的 HMAC 签名密钥，请改为至少 32 位随机字符串。也可用环境变量 PRIVATE_CLIPBOARD_AUTH_SECRET 覆盖。",
+  "auth_secret": "please-change-me-to-a-random-string-at-least-32-chars",
+  "public_base_url_comment": "对外可达地址：用于生成限时直通分享链接。本机测试用 http://localhost:3000；部署到服务器后改成你的公网地址。也可用环境变量 PUBLIC_BASE_URL 覆盖。",
+  "public_base_url": "http://localhost:3000",
+  "port_comment": "服务监听端口（默认 3000），也可用环境变量 PORT 覆盖",
+  "port": 3000
+}
